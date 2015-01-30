@@ -41,7 +41,7 @@
 ```
 
 ### 내용 보기
-* path : /api/comment
+* path : /api/view
 * parameter : id(int)
 * response :
 ```
@@ -49,11 +49,6 @@
 	{ writer : “nickname_1234”, comment : “ak_ple_hahahaha” }
 ]
 ```
-
-### 사진 업로드
-* path : /api/upload
-* response : uri(string)
-* response : result(string - “succeed” / “failed"), error(string)
 
 ### 글쓰기 (POST-json)
 * path : /api/write
