@@ -3,9 +3,14 @@
 (세션에 로그인 정보 들어있다고 가정)
 
 ### 최초 로그인 (아이디 설정)
-* path : /api/setname
-* parameter : name(string)
-* response : result(string - “succeed” / “failed"), error(string)
+* path : /api/login
+* parameter : authkey(string), name(string)
+* response : result(string - "succeed" / "failed"), error(string)
+
+### 로그인
+* path : /api/login
+* parameter : authkey(string)
+* response : result(string = "succeed" / "failed"), error(string)
 
 ### 도움이 필요한 포스팅 목록
 * path : /api/need
